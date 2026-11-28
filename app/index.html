@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home Ledger — a monthly budget that adds up</title>
+<meta name="description" content="Home Ledger: a working monthly household budget planner. See the month at a glance, edit the plan, track savings goals and tick off bills.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">Home Ledger<small>A monthly budget that adds up</small></div>
+    <nav aria-label="Sections">
+      <a href="#/">Dashboard</a>
+      <a href="#/plan">Planner</a>
+      <a href="#/goals">Goals</a>
+      <a href="#/bills">Bills</a>
+    </nav>
+  </div>
+</header>
+<main id="app" aria-live="polite"></main>
+<noscript><main><p>This budget planner needs JavaScript: every total on the page is computed live from the numbers you type.</p></main></noscript>
+<footer>Example household figures — take-home $5,200 a month. Open the Planner and replace them with your own; your edits stay in this browser. The 50/30/20 guide: 50% needs, 30% wants, 20% savings.</footer>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
